@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Missace Store Preview</title>
+<meta name="claude:search" content="A concept preview of an online store for Missace, a modest fashion and fragrance brand. Visitors tap through abaya looks on a stage with one large model and smaller looks either side, pick a size, and browse a perfume oil section. Warm ivory, taupe and gold styling; a fashion storefront mockup, not a working shop.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one stage, one large look in the centre, the others small at either side; everything else stays quiet. */
+:root{
+  --ivory:#F4EEE5; --paper:#FBF8F3; --ink:#2B2420; --taupe:#8C7868; --line:#DDD2C4; --gold:#A8854A;
+  --display:"Marcellus",Georgia,serif; --body:"Jost","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--body);font-weight:300;font-size:15px;line-height:1.55}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--taupe);font-weight:400}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance;line-height:1.15}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.note{background:var(--ink);color:var(--paper);text-align:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding:8px 16px}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:18px 20px;max-width:1240px;margin:0 auto}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:22px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--gold)}
+.brand{text-align:center;font-family:var(--display);font-size:26px;letter-spacing:.3em;padding-left:.3em;line-height:1}
+.brand small{display:block;font-family:var(--body);font-size:9px;letter-spacing:.34em;color:var(--taupe);margin-top:6px;text-transform:uppercase}
+.nav .right{justify-content:flex-end}
+.brand img{height:58px;width:auto;margin:0 auto}
+footer .brand img{height:44px}
+@media (max-width:720px){.brand img{height:42px;margin:0}footer .brand img{margin:0 auto}}
+@media (max-width:720px){.nav .left{display:none}.nav{grid-template-columns:auto 1fr;}.brand{text-align:left;font-size:21px;padding-left:0}.nav ul{gap:14px;font-size:11px}}
+</style>
+<div class="note">Concept preview · Made in Dubai · Delivered across Nigeria</div>
+<header class="nav">
+  <ul class="left"><li><a href="#abayas">Abayas</a></li><li><a href="#scent">Perfume oils</a></li><li><a href="#order">How to order</a></li></ul>
+  <div class="brand"><img src="img/logo.png" alt="Missace, where style meets scent"></div>
+  <ul class="right"><li><a href="#scent">Scent</a></li><li><a href="#top">Bag (<span id="bag">0</span>)</a></li></ul>
+</header>
+
+<style>
+.stage{position:relative;padding:8px 0 0}
+.row{display:flex;align-items:flex-end;justify-content:center;gap:clamp(18px,4vw,64px);height:clamp(420px,58vw,660px)}
+.side{display:flex;align-items:flex-end;gap:clamp(14px,3vw,48px);height:100%}
+.thumb{height:30%;opacity:.9;transition:transform .35s,opacity .35s}
+.thumb img{height:100%;width:auto}
+.thumb:hover{transform:translateY(-8px);opacity:1}
+.hero{height:100%;position:relative;flex:0 0 auto}
+.hero img{height:100%;width:auto;transition:opacity .35s;animation:sway 7s ease-in-out infinite;transform-origin:50% 100%}
+.hero img.out{opacity:0}
+@keyframes sway{0%,100%{transform:rotate(-.5deg)}50%{transform:rotate(.5deg) scale(1.006)}}
+.floor{height:1px;background:var(--line);margin:0 20px}
+.arrows{position:absolute;top:44%;left:0;right:0;display:flex;justify-content:space-between;padding:0 20px;pointer-events:none}
+.arrows button{pointer-events:auto;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:var(--paper);font-size:16px}
+.arrows button:hover{border-color:var(--gold);color:var(--gold)}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start;padding:22px 20px 44px;max-width:1240px;margin:0 auto}
+.about{max-width:340px}
+.about h1{font-size:30px;margin:6px 0 8px}
+.about p{margin:0;color:#5c5048}
+.buy{justify-self:end;width:100%;max-width:340px;border:1px solid var(--line);background:var(--paper);padding:18px}
+.price{font-family:var(--display);font-size:24px}
+.sizes{display:flex;gap:8px;margin:12px 0 14px;flex-wrap:wrap}
+.sizes button{min-width:42px;padding:7px 0;border:1px solid var(--line);font-size:13px;font-weight:400}
+.sizes button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.cta{display:grid;gap:8px}
+.btn{display:block;width:100%;text-align:center;padding:13px 12px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:400;border:1px solid var(--ink)}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn.solid:hover{background:var(--gold);border-color:var(--gold)}
+.btn.wa:hover{border-color:var(--gold);color:var(--gold)}
+.dots{display:none}
+@media (max-width:720px){
+  .row{height:440px;gap:0}.side{display:none}.arrows{top:38%;padding:0 12px}
+  .panel{grid-template-columns:1fr;padding-top:16px}.buy{max-width:none;justify-self:stretch}.about{max-width:none}
+  .dots{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 20px 4px;align-items:flex-end}
+  .dots button{flex:0 0 auto;scroll-snap-align:center;height:92px;padding-bottom:6px;border-bottom:2px solid transparent;opacity:.7}
+  .dots button[aria-current="true"]{border-color:var(--gold);opacity:1}
+  .dots img{height:100%;width:auto}
+}
+</style>
+<main id="top">
+<section class="stage" id="abayas" aria-label="Abaya collection">
+  <div class="row">
+    <div class="side" id="left"></div>
+    <div class="hero"><img id="heroImg" src="img/blush.webp" alt="Model wearing the Her Majesty abaya in blush pink"></div>
+    <div class="side" id="right"></div>
+  </div>
+  <div class="floor"></div>
+  <div class="arrows"><button id="prev" aria-label="Previous look">←</button><button id="next" aria-label="Next look">→</button></div>
+  <div class="dots" id="dots" aria-label="All looks"></div>
+  <div class="panel">
+    <div class="about">
+      <div class="eyebrow" id="count">Look 1 of 6 · Abaya collection</div>
+      <h1 id="name">Her Majesty</h1>
+      <p id="desc">Blush satin with a belted waist and flared bell sleeves. Comes with a matching chiffon scarf.</p>
+    </div>
+    <div class="buy">
+      <div class="eyebrow">Select size</div>
+      <div class="sizes" id="sizes"></div>
+      <div class="price" id="price">₦85,000</div>
+      <div class="cta" style="margin-top:12px">
+        <button class="btn solid" id="add">Add to bag</button>
+        <button class="btn wa" id="wa">Order on WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.grid-sec{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:56px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.head h2{font-size:clamp(28px,4vw,40px)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{text-align:left;display:block;width:100%}
+.card .pic{background:var(--ivory);height:clamp(260px,34vw,420px);display:flex;align-items:flex-end;justify-content:center;padding-top:18px;overflow:hidden}
+.card .pic img{height:100%;width:auto;transition:transform .5s}
+.card:hover .pic img{transform:scale(1.04)}
+.card .meta{display:flex;justify-content:space-between;gap:10px;padding:10px 2px 0;font-size:14px}
+.card .meta b{font-weight:400;font-family:var(--display);font-size:17px}
+@media (max-width:720px){.cards{grid-template-columns:repeat(2,1fr);gap:14px}.card .meta{flex-direction:column;gap:0}}
+</style>
+<section class="grid-sec">
+  <div class="wrap">
+    <div class="head"><div><div class="eyebrow">The collection</div><h2>Six abayas, each with its scarf</h2></div><div class="eyebrow">Sizes 52 to 60</div></div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<style>
+.scent{padding:64px 0}
+.scent .top{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:stretch}
+.scent .top img{width:100%;height:100%;object-fit:cover}
+.scent .tall{position:relative}
+.scent .copy{padding:8px 0 28px;max-width:520px}
+.scent .copy h2{font-size:clamp(30px,4.4vw,46px);margin:8px 0 12px}
+.scent .copy p{margin:0;color:#5c5048}
+.oils{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);margin-top:20px;background:var(--paper)}
+.oil{padding:20px;border-right:1px solid var(--line)}
+.oil:last-child{border-right:0}
+.oil h3{font-size:21px;margin:6px 0 4px}
+.oil p{margin:0 0 12px;color:#5c5048;font-size:14px}
+.oil .line{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.oil .line span{font-family:var(--display);font-size:18px}
+.oil button{font-size:11px;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:2px;font-weight:400}
+.oil button:hover{color:var(--gold);border-color:var(--gold)}
+@media (max-width:720px){.scent .top{grid-template-columns:1fr}.scent .tall{display:none}.oils{grid-template-columns:1fr}.oil{border-right:0;border-bottom:1px solid var(--line)}.oil:last-child{border-bottom:0}}
+</style>
+<section class="scent" id="scent">
+  <div class="wrap">
+    <div class="copy">
+      <div class="eyebrow">Fragrance</div>
+      <h2>Perfume oils that stay with you all day</h2>
+      <p>Concentrated oils, bottled in Dubai. A few drops on the wrist and the collar of your abaya is enough.</p>
+    </div>
+    <div class="top">
+      <img src="img/scent.jpg" alt="Three perfume oil bottles on a marble tray">
+      <div class="tall"><img src="img/dropper.jpg" alt="A hand lifting a dropper from a small perfume oil bottle"></div>
+    </div>
+    <div class="oils">
+      <div class="oil"><div class="eyebrow">Floral · 10 ml</div><h3>Rose Veil</h3><p>Damask rose, soft musk and a little vanilla.</p><div class="line"><span>₦18,000</span><button data-add>Add to bag</button></div></div>
+      <div class="oil"><div class="eyebrow">Clean · 10 ml</div><h3>White Musk</h3><p>Fresh, powdery and light enough for every day.</p><div class="line"><span>₦15,000</span><button data-add>Add to bag</button></div></div>
+      <div class="oil"><div class="eyebrow">Warm · 10 ml</div><h3>Amber Oud</h3><p>Oud, amber and saffron for evenings and occasions.</p><div class="line"><span>₦22,000</span><button data-add>Add to bag</button></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.order{background:var(--ink);color:var(--paper);padding:56px 0}
+.order h2{font-size:clamp(28px,4vw,40px);margin:8px 0 28px}
+.order .eyebrow{color:#C9B79F}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}
+.steps div{border-top:1px solid #5a4d44;padding-top:16px;counter-increment:s}
+.steps div::before{content:"0" counter(s);font-family:var(--display);font-size:22px;color:#C9A76A}
+.steps h3{font-size:20px;margin:8px 0 6px}
+.steps p{margin:0;color:#d9cfc3}
+@media (max-width:720px){.steps{grid-template-columns:1fr;gap:20px}}
+footer{padding:28px 20px 40px;text-align:center;font-size:12px;color:var(--taupe)}
+footer .brand{font-size:18px;margin-bottom:10px;color:var(--ink)}
+footer p{margin:4px auto;max-width:60ch}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:12px 18px;font-size:13px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;max-width:calc(100% - 32px);text-align:center;z-index:5}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<section class="order" id="order">
+  <div class="wrap">
+    <div class="eyebrow">How to order</div>
+    <h2>Three steps, on the site or on WhatsApp</h2>
+    <div class="steps">
+      <div><h3>Choose your look</h3><p>Pick your abaya, size and any perfume oils you would like with it.</p></div>
+      <div><h3>Pay in Naira</h3><p>Check out by card or bank transfer, or send your order straight to WhatsApp.</p></div>
+      <div><h3>We deliver</h3><p>Your order is confirmed by message and sent to your address in Nigeria.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="brand"><img src="img/logo.png" alt="Missace"></div>
+  <p><a href="https://www.instagram.com/missace_ng/">@missace_ng on Instagram</a></p>
+  <p>Concept preview. Model and product images are AI-generated samples, and names, scents and prices other than Her Majesty are placeholders. Buttons do not place real orders.</p>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const looks=[
+ {id:"blush",name:"Her Majesty",price:"₦85,000",desc:"Blush satin with a belted waist and flared bell sleeves. Comes with a matching chiffon scarf.",alt:"blush pink"},
+ {id:"mauve",name:"Pearl Row",price:"₦78,000",desc:"Dusty mauve crepe with a line of pearl buttons and a champagne side panel. Scarf included.",alt:"dusty mauve"},
+ {id:"sky",name:"Azure",price:"₦72,000",desc:"Sky blue satin, gathered at the waist with a full skirt and soft cuffs. Scarf included.",alt:"sky blue"},
+ {id:"brown",name:"Cocoa",price:"₦65,000",desc:"Chocolate crepe in a clean, loose cut with a keyhole neckline. Scarf included.",alt:"chocolate brown"},
+ {id:"black",name:"Noor",price:"₦82,000",desc:"Black with a lace-embroidered front panel and sleeve edges. Scarf included.",alt:"black"},
+ {id:"slate",name:"Dusk",price:"₦88,000",desc:"Slate blue two-piece: an open robe with beaded trim over a matching inner dress. Scarf included.",alt:"slate blue"}
+];
+const $=id=>document.getElementById(id);
+let cur=0,bag=0,size="56";
+const n=looks.length,at=i=>looks[((i%n)+n)%n];
+function thumb(i){const l=at(i),b=document.createElement("button");b.className="thumb";b.setAttribute("aria-label","Show "+l.name);
+  b.innerHTML='<img src="img/'+l.id+'.webp" alt="">';b.onclick=()=>show(((i%n)+n)%n);return b}
+function show(i){
+  cur=((i%n)+n)%n;const l=looks[cur],h=$("heroImg");
+  h.classList.add("out");
+  setTimeout(()=>{h.src="img/"+l.id+".webp";h.alt="Model wearing the "+l.name+" abaya in "+l.alt;h.classList.remove("out")},200);
+  $("left").replaceChildren(thumb(cur-2),thumb(cur-1));
+  $("right").replaceChildren(thumb(cur+1),thumb(cur+2));
+  $("name").textContent=l.name;$("desc").textContent=l.desc;$("price").textContent=l.price;
+  $("count").textContent="Look "+(cur+1)+" of "+n+" · Abaya collection";
+  [...$("dots").children].forEach((d,k)=>d.setAttribute("aria-current",k===cur));
+}
+function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),2600)}
+function addBag(what){bag++;$("bag").textContent=bag;toast(what+" added to your bag")}
+looks.forEach((l,k)=>{
+  const d=document.createElement("button");d.setAttribute("aria-label","Show "+l.name);d.innerHTML='<img src="img/'+l.id+'.webp" alt="">';d.onclick=()=>show(k);$("dots").append(d);
+  const c=document.createElement("button");c.className="card";
+  c.innerHTML='<div class="pic"><img src="img/'+l.id+'.webp" alt="'+l.name+' abaya in '+l.alt+'" loading="lazy"></div><div class="meta"><b>'+l.name+'</b><span>'+l.price+'</span></div>';
+  c.onclick=()=>{show(k);$("top").scrollIntoView({behavior:"smooth"})};$("cards").append(c);
+});
+["52","54","56","58","60"].forEach(s=>{const b=document.createElement("button");b.textContent=s;b.setAttribute("aria-pressed",s===size);
+  b.onclick=()=>{size=s;[...$("sizes").children].forEach(x=>x.setAttribute("aria-pressed",x===b))};$("sizes").append(b)});
+$("prev").onclick=()=>show(cur-1);$("next").onclick=()=>show(cur+1);
+document.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)});
+$("add").onclick=()=>addBag(looks[cur].name+", size "+size);
+$("wa").onclick=()=>toast("On the live store this opens WhatsApp with "+looks[cur].name+", size "+size+", ready to send");
+document.querySelectorAll("[data-add]").forEach(b=>b.onclick=()=>addBag(b.closest(".oil").querySelector("h3").textContent));
+show(0);
+</script>
+</body>
+</html>
